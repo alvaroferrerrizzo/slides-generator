@@ -1,23 +1,33 @@
 {
-  "company": "",
+  "company": "Massive Rocket",
   "colors": {
-    "primary": "",
-    "secondary": "",
-    "accent": "",
+    "primary": "#E82B23",
+    "secondary": "#242426",
+    "accent": "#F2847F",
     "background": "#FFFFFF",
-    "text": "#1A1A1A",
-    "subtitle": "#666666"
+    "text": "#242426",
+    "subtitle": "#666666",
+    "white": "#FFFFFF",
+    "accent_bg": "#FAFAFA",
+    "proof_bg": "#1A1A1C"
   },
   "fonts": {
-    "title": "",
-    "subtitle": "",
-    "body": "",
-    "fallback": "Arial"
+    "title": "Outfit",
+    "subtitle": "Outfit",
+    "body": "Outfit",
+    "body_light": "Outfit Light",
+    "body_bold": "Outfit",
+    "handwriting": "Kalam",
+    "fallback": "Open Sans"
   },
   "logo": {
     "path": "brand/logo.png",
     "placement": "top-right",
     "maxHeightPt": 40
+  },
+  "slide": {
+    "width_inches": 10,
+    "height_inches": 5.625
   },
   "layouts": {
     "titleSlide": {

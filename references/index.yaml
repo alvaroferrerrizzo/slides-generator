@@ -1,0 +1,192 @@
+projects:
+  # ── Just Eat ─────────────────────────────────────────────────────────────────
+  - name: "Just Eat"
+    folder: "references/justeat/"
+    industry: "QSR / Food Delivery"
+    project_name: "Project Data Ignite"
+    phases: ["D", "A", "T", "A"]
+    tools: ["Braze", "Snowflake", "Hightouch", "BigQuery"]
+    capabilities:
+      - "architecture_assessment"
+      - "reverse_etl"
+      - "ai_decisioning"
+      - "nba_orchestration"
+      - "propensity_models"
+      - "use_case_roadmap"
+    proof_points:
+      - phase: "D"
+        slide_types: ["phase_with_data", "stat_cards"]
+        client: "Just Eat — Project Data Ignite"
+        text: >-
+          Identified 72-hour batch delays and missing Reverse ETL capability.
+          Designed optimized DWH vision and phased roadmap with costed deliverables.
+
+      - phase: "A"
+        slide_types: ["phase_with_data", "two_column_compare"]
+        client: "Just Eat"
+        text: >-
+          Single customer propensity model for reactivation vouchers vs.
+          segment-based targeting — projected impact of €7M through smarter,
+          data-driven retention.
+
+      - phase: "A"
+        slide_types: ["phase_with_data", "card_grid"]
+        client: "Just Eat — Project Data Ignite"
+        text: >-
+          Moving from rule-based orchestration to AI-driven NBA. MVP
+          infrastructure, propensity models, and measurement structure —
+          designed to scale across 21 identified use cases.
+
+      - phase: "all"
+        slide_types: ["card_grid", "closing"]
+        client: "Just Eat — \"The Big 4\""
+        text: >-
+          21 use cases identified and quantified. Roadmap structured around
+          4 high-impact categories to deliver swift, measurable business outcomes.
+
+      - phase: "D"
+        slide_types: ["stat_cards", "content_with_metrics"]
+        client: "Just Eat + RTL+"
+        text: >-
+          Both faced 72-hour batch delays. We designed architectures enabling
+          real-time triggers and gave CRM teams autonomous access to warehouse
+          data via Reverse ETL.
+
+    files:
+      - path: "references/justeat/2025 Project Data Ignite Agency Kick Off.pdf"
+        description: >-
+          Full agency kick-off deck covering scope (4 phases), use case
+          roadmap (21 use cases, "Big 4"), architecture assessment rationale,
+          and desired outcomes. Key data: 72h batch delays, €7M propensity
+          model impact.
+
+  # ── e.l.f. Cosmetics ────────────────────────────────────────────────────────
+  - name: "e.l.f. Cosmetics"
+    folder: "references/elf/"
+    industry: "Beauty / Retail"
+    project_name: ""
+    phases: ["A", "T"]
+    tools: ["Hightouch", "Snowflake", "Braze", "Salesforce", "CrowdTwist", "OrderGroove", "Jebbit", "GA4"]
+    capabilities:
+      - "identity_resolution"
+      - "golden_record"
+      - "reverse_etl"
+      - "event_pipelines"
+      - "parent_model"
+      - "multi_brand_multi_geo"
+    proof_points:
+      - phase: "A"
+        slide_types: ["phase_with_data", "three_column"]
+        client: "e.l.f. Cosmetics"
+        text: >-
+          Customers interacted across e-commerce, loyalty, quizzes, and
+          subscriptions — each system creating its own ID. IDR unified them
+          into one profile.
+
+      - phase: "A"
+        slide_types: ["phase_with_data"]
+        client: "e.l.f. Cosmetics"
+        text: >-
+          Resolved fragmented IDs across e-commerce, loyalty (CrowdTwist),
+          subscriptions (OrderGroove), and beauty profiles (Jebbit) into a
+          single Golden Record with Hightouch IDR.
+
+      - phase: "A"
+        slide_types: ["phase_with_data", "framework_columns"]
+        client: "e.l.f. Cosmetics"
+        text: >-
+          Built multi-brand, multi-geo identity resolution with regional
+          IDR graphs and Golden Record survivorship rules (recency,
+          frequency, source priority).
+
+      - phase: "T"
+        slide_types: ["phase_with_data", "stat_cards"]
+        client: "e.l.f. Cosmetics"
+        text: >-
+          Built event pipelines across 10+ sources including CrowdTwist,
+          GA4, Ordergroove, and Salesforce via Hightouch — enabling
+          real-time activation from Snowflake.
+
+      - phase: "T"
+        slide_types: ["phase_with_data"]
+        client: "RTL+ & e.l.f. Cosmetics"
+        text: >-
+          RTL+: Unlocked BigQuery → Braze activation for autonomous CRM.
+          e.l.f.: Built event pipelines across 10+ sources including
+          CrowdTwist, GA4, and Ordergroove via Hightouch.
+
+    files:
+      - path: "references/elf/e.l.f. Cosmetics, Inc. __ MR - IDR (1).pdf"
+        description: >-
+          Identity Resolution deep-dive: challenge (one person = 5-6 profiles),
+          deterministic + probabilistic matching with Hightouch, ID graph
+          structure.
+
+      - path: "references/elf/e.l.f. Cosmetics, Inc. __ MR - Golden Record.pdf"
+        description: >-
+          Golden Record methodology: survivorship rules (recency, frequency,
+          source priority, array), GR sources (Salesforce, CrowdTwist,
+          OrderGroove, Jebbit, GA), attributes selection.
+
+      - path: "references/elf/e.l.f. Cosmetics, Inc. __ MR - external_id.pdf"
+        description: >-
+          External ID strategy: challenge of email-as-external_id, Option A
+          (Hightouch ID) vs Option B (Ecomm ID), pros/cons of each approach.
+
+      - path: "references/elf/e.l.f. Cosmetics, Inc. __ MR - Hightouch events.pdf"
+        description: >-
+          Hightouch Events setup: sources and event types, webhook
+          integrations across 10+ platforms, data normalization,
+          transformation functions.
+
+      - path: "references/elf/e.l.f. Cosmetics, Inc. __ MR - Parent Model Discussion.pdf"
+        description: >-
+          Parent Model design: regional vs. global IDR graphs, identity
+          graph structure with country/brand dimensions, SQL examples for
+          model queries.
+
+  # ── RTL+ ────────────────────────────────────────────────────────────────────
+  - name: "RTL+"
+    folder: "references/rtl/"
+    industry: "Media / Streaming"
+    project_name: ""
+    phases: ["D", "T"]
+    tools: ["Braze", "BigQuery", "Hightouch"]
+    capabilities:
+      - "architecture_assessment"
+      - "warehouse_data_activation"
+      - "churn_prevention"
+      - "crm_autonomy"
+      - "consumer_insights"
+    proof_points:
+      - phase: "T"
+        slide_types: ["phase_with_data", "stat_cards"]
+        client: "RTL+"
+        text: >-
+          Unlocked BigQuery → Braze warehouse data activation, enabling
+          CRM team to autonomously ingest new data types and build segments
+          without BI support.
+
+      - phase: "D"
+        slide_types: ["content_with_metrics", "two_column_compare"]
+        client: "RTL+"
+        text: >-
+          "Pick up where you left off" — re-engaging users who dropped off
+          mid-content with contextual messages, driving retention without
+          blanket discounts.
+
+      - phase: "all"
+        slide_types: ["two_column_compare", "content_with_metrics"]
+        client: "RTL+"
+        text: >-
+          Strategic assessment identified churn as key challenge. Recommended
+          lightweight CDP approach with warehouse data activation and
+          quick-win CRM campaigns for immediate retention impact.
+
+    files:
+      - path: "references/rtl/CW-RTL+ Strategy Paper-170326-104246.pdf"
+        description: >-
+          Full strategy paper: executive summary, workstream recommendations
+          (warehouse data activation, consumer insights, quick-win campaigns),
+          churn analysis, short-term retention recommendations, technology
+          stack assessment.

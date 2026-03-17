@@ -1,0 +1,290 @@
+meta:
+  title: "CDP Migration Sales Deck"
+  output_filename: "CDP_Migration_Sales_Deck.pptx"
+
+slides:
+  # ── Slide 1: Title ──────────────────────────────────────────────────────────
+  - type: title
+    title: "Customer Data Platforms"
+    subtitle: "From Fragmented Data to Intelligent Customer Activation"
+    tagline: "Business Value  ·  Migration Approach  ·  Proven Results"
+    bottom_bar: "MASSIVE ROCKET  ·  Global Braze & Snowflake Agency  ·  200+ Implementations"
+
+  # ── Slide 2: Section — Business Value ───────────────────────────────────────
+  - type: section_divider
+    title: "The Business Value of CDPs"
+    subtitle: "Why leading companies are making CDPs a strategic priority"
+
+  # ── Slide 3: Single Customer View ───────────────────────────────────────────
+  - type: three_column
+    title: "The Single Customer View"
+    handwriting_subtitle: "One person should never look like six."
+    columns:
+      - title: "The Problem"
+        color_role: "text"
+        body: >-
+          Customer data lives in silos — e-commerce, loyalty, apps, CRM,
+          support. One real person can appear as 5-6 different profiles
+          across your systems.
+      - title: "The Solution"
+        color_role: "primary"
+        body: >-
+          A CDP resolves fragmented identifiers into a unified profile —
+          the "Golden Record" — using deterministic and probabilistic
+          identity matching.
+      - title: "Business Impact"
+        color_role: "text"
+        body: >-
+          Every team gets autonomous access to a single source of truth.
+          No more waiting on BI. No more conflicting data across systems.
+    proof_point:
+      client: "e.l.f. Cosmetics"
+      text: >-
+        Customers interacted across e-commerce, loyalty, quizzes, and
+        subscriptions — each system creating its own ID. IDR unified them
+        into one profile.
+
+  # ── Slide 4: Hyper-Personalization ──────────────────────────────────────────
+  - type: content_with_metrics
+    title: "Hyper-Personalization at Scale"
+    handwriting_subtitle: "The right message, to the right person, at the right time."
+    body_lines:
+      - text: "From batch campaigns to real-time relevance"
+        bold: true
+        font_size: 15
+        space_after: 12
+      - text: >-
+          Use behavioral signals — browsing patterns, session drop-offs,
+          purchase cadence — to trigger context-aware actions as they happen.
+        font_size: 12
+        space_after: 14
+      - text: "Anticipate what customers need before they ask."
+        bold: true
+        font_size: 13
+        color_role: "primary"
+        space_after: 14
+      - text: >-
+          With unified profiles and real-time data pipelines, every
+          interaction becomes an opportunity to deliver value — not noise.
+        font_size: 12
+    metrics:
+      - label: "Engagement"
+        value: "Higher open and click-through rates"
+      - label: "Conversion"
+        value: "More revenue per message sent"
+      - label: "Retention"
+        value: "Longer customer lifetime value"
+    proof_point:
+      client: "RTL+"
+      text: >-
+        "Pick up where you left off" — re-engaging users who dropped off
+        mid-content with contextual messages, driving retention without
+        blanket discounts.
+
+  # ── Slide 5: Retention & Churn ──────────────────────────────────────────────
+  - type: two_column_compare
+    title: "Retention & Churn Mitigation"
+    handwriting_subtitle: "Stop reacting. Start predicting."
+    left:
+      title: "Reactive Approach"
+      items:
+        - "Wait for customers to leave, then chase"
+        - "Blanket discounts erode margin"
+        - "High cost per incremental order (CpIO)"
+        - "Budget wasted on already-loyal customers"
+    right:
+      title: "Proactive with CDP"
+      items:
+        - text: "Detect churn signals before the customer leaves"
+        - text: "Propensity models target only at-risk users"
+        - text: "Reactivation vouchers go where they matter"
+        - text: "Compound growth in customer lifetime value"
+          bold: true
+          color_role: "accent"
+    proof_point:
+      client: "Just Eat"
+      text: >-
+        Single customer propensity model for reactivation vouchers vs.
+        segment-based targeting — projected impact of €7M through smarter,
+        data-driven retention.
+
+  # ── Slide 6: Operational Efficiency ─────────────────────────────────────────
+  - type: stat_cards
+    title: "Operational Efficiency & Agility"
+    handwriting_subtitle: "From insight to execution — without a ticket to engineering."
+    stats:
+      - headline: "72h → Real-time"
+        description: "Replace overnight batch processing with real-time data responsiveness. Campaigns react to customer behavior as it happens."
+      - headline: "Self-serve CRM"
+        description: "Marketing teams go from insight to execution autonomously. No dependency on BI or engineering for segmentation and activation."
+      - headline: "Scale without limits"
+        description: "Managed platforms handle millions of real-time decisions seamlessly. No performance degradation as volumes grow."
+    proof_point:
+      client: "Just Eat + RTL+"
+      text: >-
+        Both faced 72-hour batch delays. We designed architectures enabling
+        real-time triggers and gave CRM teams autonomous access to warehouse
+        data via Reverse ETL.
+
+  # ── Slide 7: Architecture Diagram ──────────────────────────────────────────
+  - type: diagram_slide
+    title: "CDP Architecture — End-to-End Data Flow"
+    subtitle: "From fragmented sources through identity resolution to real-time activation"
+    diagram_path: "diagrams/cdp-data-flow.png"
+
+  # ── Slide 8: Section — Our Approach ─────────────────────────────────────────
+  - type: section_divider
+    title: "Massive Rocket's Approach"
+    subtitle: "A proven framework for CDP migration — from assessment to AI activation"
+
+  # ── Slide 9: D.A.T.A. Framework ────────────────────────────────────────────
+  - type: framework_columns
+    title: "The D.A.T.A. Framework"
+    handwriting_subtitle: "Your roadmap from fragmented data to intelligent activation"
+    steps:
+      - letter: "D"
+        title: "Data\nCollection"
+        phase_label: "Phase 1"
+        phase_title: "Architecture Assessment\n& Planning"
+        description: "Assess your data landscape,\nidentify gaps, and design\nthe target architecture"
+      - letter: "A"
+        title: "Analytics &\nIdentity"
+        phase_label: "Phase 2"
+        phase_title: "Identity Resolution\n& The Golden Record"
+        description: "Unify customer profiles\nthrough deterministic and\nprobabilistic matching"
+      - letter: "T"
+        title: "Technology\nEnablement"
+        phase_label: "Phase 3"
+        phase_title: "Reverse ETL &\nData Activation"
+        description: "Unlock warehouse data\nfor real-time marketing\nacross all platforms"
+      - letter: "A"
+        title: "Activation &\nIntelligence"
+        phase_label: "Phase 4"
+        phase_title: "AI Decisioning &\nNBA Orchestration"
+        description: "Deploy AI-driven next\nbest actions across\nevery channel"
+
+  # ── Slide 10: Phase 1 ──────────────────────────────────────────────────────
+  - type: phase_with_data
+    phase_num: 1
+    title: "Architecture Assessment & Planning"
+    handwriting_subtitle: "Map the landscape before you build"
+    data_letter: "D"
+    data_label: "Data Collection"
+    items:
+      - title: "Gap Analysis"
+        description: >-
+          Audit existing data ingestions and identify critical capability
+          gaps — like the need for a Reverse ETL layer or real-time event streaming.
+      - title: "Infrastructure Design"
+        description: >-
+          Design the target-state architecture for the customer data
+          warehouse — optimized for activation, not just storage.
+      - title: "Roadmap & Prioritization"
+        description: >-
+          Build a phased project plan structured around ROI. Quick wins
+          first, then scale — every initiative quantified on impact vs. effort.
+    proof_point:
+      client: "Just Eat — Project Data Ignite"
+      text: >-
+        Identified 72-hour batch delays and missing Reverse ETL capability.
+        Designed optimized DWH vision and phased roadmap with costed deliverables.
+
+  # ── Slide 11: Phase 2 + IDR Diagram ────────────────────────────────────────
+  - type: diagram_slide
+    title: "Identity Resolution & The Golden Record"
+    subtitle: "Deterministic and probabilistic matching into a single unified profile"
+    diagram_path: "diagrams/idr-golden-record.png"
+    proof_point:
+      client: "e.l.f. Cosmetics"
+      text: >-
+        Resolved fragmented IDs across e-commerce, loyalty (CrowdTwist),
+        subscriptions (OrderGroove), and beauty profiles (Jebbit) into a
+        single Golden Record with Hightouch IDR.
+
+  # ── Slide 12: Phase 3 ──────────────────────────────────────────────────────
+  - type: phase_with_data
+    phase_num: 3
+    title: "Reverse ETL & Data Activation"
+    handwriting_subtitle: "Unlock your warehouse for the people who need it most"
+    data_letter: "T"
+    data_label: "Technology Enablement"
+    items:
+      - title: "Warehouse-Native Activation"
+        description: >-
+          Use Reverse ETL tools like Hightouch to push modeled data and
+          segments from your DWH directly to downstream platforms.
+      - title: "Real-time Event Pipelines"
+        description: >-
+          Ingest events from webhooks, SDKs, and third-party systems.
+          Transform and route them to Braze, Snowflake, and ad networks in real time.
+      - title: "Marketing Autonomy"
+        description: >-
+          CRM teams create segments, ingest new data types, and launch
+          campaigns — without filing a ticket to BI or engineering.
+    proof_point:
+      client: "RTL+ & e.l.f. Cosmetics"
+      text: >-
+        RTL+: Unlocked BigQuery to Braze activation for autonomous CRM.
+        e.l.f.: Built event pipelines across 10+ sources including
+        CrowdTwist, GA4, and Ordergroove via Hightouch.
+
+  # ── Slide 13: Phase 4 ──────────────────────────────────────────────────────
+  - type: phase_with_data
+    phase_num: 4
+    title: "AI Decisioning & NBA Orchestration"
+    handwriting_subtitle: "From rules to intelligence — let the data decide"
+    data_letter: "A"
+    data_label: "Activation & Intelligence"
+    items:
+      - title: "Next Best Action (NBA)"
+        description: >-
+          Replace static campaign rules and manual frequency capping with
+          AI that determines the optimal action for each customer.
+      - title: "Contextual Bandits"
+        description: >-
+          AI agents simultaneously test content, timing, and channel per
+          individual — learning and optimizing continuously.
+      - title: "Measurement & Scaling"
+        description: >-
+          Built-in incrementality testing and A/B frameworks ensure every
+          AI-driven action is measurable and accountable.
+    proof_point:
+      client: "Just Eat — Project Data Ignite"
+      text: >-
+        Moving from rule-based orchestration to AI-driven NBA. MVP
+        infrastructure, propensity models, and measurement structure —
+        designed to scale across 21 identified use cases.
+
+  # ── Slide 14: Use-Case Execution ────────────────────────────────────────────
+  - type: card_grid
+    title: "Use-Case Driven Execution"
+    handwriting_subtitle: "We don't just build the technology — we drive the business results."
+    columns: 2
+    cards:
+      - title: "Personalized\nRecommendations"
+        description: "AI-powered product and content recommendations using real-time behavioral data and contextual signals."
+      - title: "Loyalty Propensity\nTargeting"
+        description: "Propensity models identify who needs a nudge vs. who's already loyal — reducing wasted spend and improving CpIO."
+      - title: "AI-Driven Campaign\nOrchestration"
+        description: "Next Best Action decisioning replaces rule-based logic with contextual bandits that learn and optimize continuously."
+      - title: "Reactivation &\nChurn Prevention"
+        description: "Detect churn signals early and deploy targeted win-back campaigns with precision — not blanket discounts."
+    proof_point:
+      client: "Just Eat — \"The Big 4\""
+      text: >-
+        21 use cases identified and quantified. Roadmap structured around
+        4 high-impact categories to deliver swift, measurable business outcomes.
+
+  # ── Slide 15: Closing ──────────────────────────────────────────────────────
+  - type: closing
+    title: "Ready to ignite your data?"
+    subtitle: "Let's build your CDP migration roadmap together."
+    contact_lines:
+      - text: "MASSIVE ROCKET"
+        bold: true
+        font_size: 12
+      - text: "100+ Braze & Snowflake Experts  ·  200+ Implementations  ·  US, EMEA & APAC"
+        font_size: 10
+      - text: "massiverocket.com"
+        font_size: 11
+        color_role: "primary"
