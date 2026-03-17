@@ -1,0 +1,38 @@
+{
+  "company": "",
+  "colors": {
+    "primary": "",
+    "secondary": "",
+    "accent": "",
+    "background": "#FFFFFF",
+    "text": "#1A1A1A",
+    "subtitle": "#666666"
+  },
+  "fonts": {
+    "title": "",
+    "subtitle": "",
+    "body": "",
+    "fallback": "Arial"
+  },
+  "logo": {
+    "path": "brand/logo.png",
+    "placement": "top-right",
+    "maxHeightPt": 40
+  },
+  "layouts": {
+    "titleSlide": {
+      "logoPosition": "top-right",
+      "titleAlignment": "center"
+    },
+    "contentSlide": {
+      "logoPosition": "top-right",
+      "titleAlignment": "left",
+      "bodyAlignment": "left"
+    },
+    "sectionDivider": {
+      "logoPosition": "top-right",
+      "titleAlignment": "center",
+      "useAccentBackground": true
+    }
+  }
+}
