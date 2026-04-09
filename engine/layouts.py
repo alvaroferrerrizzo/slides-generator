@@ -628,6 +628,79 @@ def diagram_slide(prs, brand, content, slide_num, total):
     add_slide_number(slide, slide_num, total)
 
 
+# ── Layout: Timeline ─────────────────────────────────────────────────────────
+
+def timeline_slide(prs, brand, content, slide_num, total):
+    """Weekly timeline/roadmap with activities mapped to weeks."""
+    slide = prs.slides.add_slide(prs.slide_layouts[6])
+    add_logo_placeholder(slide, brand)
+
+    add_textbox(slide, Inches(0.6), Inches(0.3), Inches(8), Inches(0.6),
+                content.get("title", ""), font_size=Pt(28), bold=True,
+                color=brand.color("text"))
+
+    hw = content.get("handwriting_subtitle", "")
+    if hw:
+        add_textbox(slide, Inches(0.6), Inches(0.85), Inches(6), Inches(0.4),
+                    hw, font_name=brand.font("body_light"),
+                    font_size=Pt(14), color=brand.color("primary"))
+
+    weeks = content.get("weeks", [])
+    n = len(weeks) or 1
+
+    # Calculate column widths — fit all weeks with spacing
+    total_width = 8.8
+    gap = 0.1
+    col_width = (total_width - gap * (n - 1)) / n
+    header_y = Inches(1.4)
+    bar_y = Inches(1.8)
+    content_y = Inches(2.0)
+
+    for i, week in enumerate(weeks):
+        x = Inches(0.6 + i * (col_width + gap))
+
+        # Week header badge
+        add_rounded_rect(slide, x, header_y, Inches(col_width), Inches(0.35),
+                         brand.color("primary") if week.get("highlight") else brand.color("secondary"),
+                         week.get("label", f"Week {i+1}"),
+                         font_size=Pt(9), bold=True, font_color=brand.color("white"))
+
+        # Activities as stacked text
+        activities = week.get("activities", [])
+        activity_lines = []
+        for act in activities:
+            if isinstance(act, str):
+                activity_lines.append({
+                    "text": act, "font_size": Pt(9),
+                    "color": brand.color("text"), "space_after": 6,
+                    "font_name": brand.font("body"),
+                })
+            else:
+                activity_lines.append({
+                    "text": act.get("text", ""), "font_size": Pt(9),
+                    "color": brand.color("primary") if act.get("bold") else brand.color("text"),
+                    "bold": act.get("bold", False), "space_after": 6,
+                    "font_name": brand.font("body"),
+                })
+
+        if activity_lines:
+            add_multiline_textbox(slide, x + Inches(0.05), content_y,
+                                  Inches(col_width - 0.1), Inches(2.2),
+                                  activity_lines)
+
+    # Optional milestone marker at the end
+    milestone = content.get("milestone", "")
+    if milestone:
+        # Final deliverable callout — right-aligned at end of timeline
+        last_x = Inches(0.6 + (n - 1) * (col_width + gap))
+        add_rounded_rect(slide, last_x, Inches(4.0), Inches(col_width), Inches(0.4),
+                         brand.color("primary"), milestone,
+                         font_size=Pt(10), bold=True, font_color=brand.color("white"))
+
+    _maybe_proof(slide, content, brand)
+    add_slide_number(slide, slide_num, total)
+
+
 # ── Layout Registry ──────────────────────────────────────────────────────────
 
 LAYOUT_REGISTRY = {
@@ -641,5 +714,6 @@ LAYOUT_REGISTRY = {
     "phase_with_data": phase_slide,
     "card_grid": card_grid,
     "diagram_slide": diagram_slide,
+    "timeline": timeline_slide,
     "closing": closing_slide,
 }

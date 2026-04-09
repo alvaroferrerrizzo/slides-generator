@@ -1,0 +1,193 @@
+meta:
+  title: "Massive Rocket Martech Audit"
+  output_filename: "Martech_Audit.pptx"
+
+slides:
+  # ── Slide 1: Title ──────────────────────────────────────────────────────────
+  - type: title
+    title: "The Martech Audit"
+    subtitle: "Aligning Your Technology Stack with Your Business Ambition"
+    tagline: "Data Flow  ·  Identity  ·  AI Readiness  ·  Maturity"
+    bottom_bar: "MASSIVE ROCKET  ·  Global Braze & Snowflake Agency  ·  200+ Implementations"
+
+  # ── Slide 2: Section — What Is a Martech Audit ─────────────────────────────
+  - type: section_divider
+    title: "The Martech Audit Defined"
+    subtitle: "A comprehensive evaluation of your CRM data and martech operating model"
+
+  # ── Slide 3: Audit Pillars ─────────────────────────────────────────────────
+  - type: three_column
+    title: "End-to-End Evaluation"
+    handwriting_subtitle: "People, processes, and platforms — not just tools."
+    columns:
+      - title: "Data Flow & Identity"
+        color_role: "primary"
+        body: >-
+          Map customer data movement across primary systems (Snowflake, Hightouch,
+          Braze). Assess how users are stitched across online and offline channels
+          to create a Golden Record.
+      - title: "AI Readiness"
+        color_role: "text"
+        body: >-
+          Determine if data is clean, structured, and accessible enough for
+          personalization and AI decisioning. No AI strategy survives dirty data.
+      - title: "Maturity Benchmarking"
+        color_role: "text"
+        body: >-
+          Score 12 fundamental pillars on a 1–5 scale, from "Initial" (ad-hoc)
+          to "Optimizing" (innovation-ready). Know exactly where you stand.
+    proof_point:
+      client: "Just Eat — Project Data Ignite"
+      text: >-
+        Identified 72-hour batch delays and missing Reverse ETL capability.
+        Designed optimized DWH vision and phased roadmap with costed deliverables.
+
+  # ── Slide 4: User 360 / Golden Record ──────────────────────────────────────
+  - type: content_with_metrics
+    title: "Building a Reliable User 360 Profile"
+    handwriting_subtitle: "If marketers don't trust the profile, they won't use the tools."
+    body_lines:
+      - text: "Creating a Single Source of Truth for Every Customer"
+        bold: true
+        font_size: 15
+        space_after: 12
+      - text: >-
+          The foundation of modern engagement is a reliable Golden Record that
+          follows the customer across every touchpoint — deterministic matching
+          of User ID, Email, and Device ID with zero guesswork.
+        font_size: 12
+        space_after: 14
+      - text: "Warehouse-native. Governed. Persistent."
+        bold: true
+        font_size: 13
+        color_role: "primary"
+        space_after: 14
+      - text: >-
+          Build the 360 view directly on your data warehouse so it is governed,
+          accessible, and the single authority across every downstream system.
+        font_size: 12
+    metrics:
+      - label: "Identity Strategy"
+        value: "100% deterministic match across unique identifiers"
+      - label: "Cross-Channel"
+        value: "App, Web, POS, Kiosk — no anonymous gaps"
+      - label: "Conflict Resolution"
+        value: "Programmatic rules for winning attributes"
+    proof_point:
+      client: "e.l.f. Cosmetics"
+      text: >-
+        Resolved fragmented IDs across e-commerce, loyalty (CrowdTwist),
+        subscriptions (OrderGroove), and beauty profiles (Jebbit) into a
+        single Golden Record with Hightouch IDR.
+
+  # ── Slide 5: Segment Activation ────────────────────────────────────────────
+  - type: two_column_compare
+    title: "Segment Activation Across the Stack"
+    handwriting_subtitle: "Closing the Insight-to-Action Gap."
+    left:
+      title: "Before the Audit"
+      items:
+        - "Segments stored but not activated"
+        - "Manual spreadsheets and SQL tickets"
+        - "72-hour batch delays to reach channels"
+        - "Reactive campaigns, no predictive signals"
+    right:
+      title: "After the Audit"
+      items:
+        - text: "Define once, sync everywhere — CRM and Paid Media"
+        - text: "Self-serve visual audience builder for marketers"
+        - text: "Event-driven triggers in real time"
+        - text: "AI propensity scores suppress irrelevant offers"
+          bold: true
+          color_role: "accent"
+    proof_point:
+      client: "RTL+"
+      text: >-
+        Unlocked BigQuery → Braze warehouse data activation, enabling
+        CRM team to autonomously ingest new data types and build segments
+        without BI support.
+
+  # ── Slide 6: Lean Stack ────────────────────────────────────────────────────
+  - type: stat_cards
+    title: "Simplicity & The Lean Stack"
+    handwriting_subtitle: "Best-of-Breed, not Most-of-Breed."
+    stats:
+      - headline: "20–35% Cost Reduction"
+        description: "Rationalize overlapping tools — multiple event trackers, redundant CDPs — and target measurable savings in total martech spend."
+      - headline: "10–20% Time Back"
+        description: "Simplify the tracking layer (SDKs/APIs) and reduce engineering overhead so technical teams focus on high-value work."
+      - headline: "Plug & Play Architecture"
+        description: "A composable, warehouse-native CDP approach lets you add new capabilities without a full rebuild. Scale on your terms."
+    proof_point:
+      client: "RTL+"
+      text: >-
+        Strategic assessment identified churn as key challenge. Recommended
+        lightweight CDP approach with warehouse data activation and
+        quick-win CRM campaigns for immediate retention impact.
+
+  # ── Slide 7: Business Outcomes ─────────────────────────────────────────────
+  - type: card_grid
+    title: "Measurable Impact"
+    handwriting_subtitle: "Transforming data into a growth engine."
+    columns: 2
+    cards:
+      - title: "10–12M\nIncremental Orders"
+        description: "Identified use cases forecasted to generate 10–12M incremental orders through optimized lifecycle journeys and AI-driven activation."
+      - title: "€7M\nSavings"
+        description: "Projected savings via propensity-based voucher allocation — targeting at-risk customers instead of blanket discounting."
+      - title: "180–200%\nEngagement Lift"
+        description: "Optimized lifecycle journeys resulting in engagement 180–200% above industry averages across email, push, and in-app."
+      - title: "36–142%\nConversion Rise"
+        description: "Stack optimization driving conversion uplifts across key journeys — from onboarding to reactivation."
+    proof_point:
+      client: "Just Eat — \"The Big 4\""
+      text: >-
+        21 use cases identified and quantified. Roadmap structured around
+        4 high-impact categories to deliver swift, measurable business outcomes.
+
+  # ── Slide 8: Timeline ────────────────────────────────────────────────────
+  - type: timeline
+    title: "Evaluation Roadmap"
+    handwriting_subtitle: "A structured path from discovery to recommendation."
+    weeks:
+      - label: "Week 1"
+        activities:
+          - "Stakeholder interviews (top 3)"
+          - "Strategic objectives & KPI alignment"
+      - label: "Week 2"
+        activities:
+          - "High-level architecture review"
+          - "Data integration light audit"
+      - label: "Week 3"
+        activities:
+          - "Strategic gap analysis"
+          - "Vendor & architecture scoring"
+      - label: "Week 4"
+        activities:
+          - "Limited data flow & schema mapping"
+          - "High-level risk & dependency mapping"
+      - label: "Week 5"
+        activities:
+          - "Cost savings analysis"
+          - "Impact roadmap development"
+      - label: "Week 6"
+        highlight: true
+        activities:
+          - text: "Final recommendation delivered"
+            bold: true
+          - "12-month migration roadmap"
+    milestone: "Final Recommendation & 12-Month Roadmap Delivered"
+
+  # ── Slide 9: Closing ──────────────────────────────────────────────────────
+  - type: closing
+    title: "Ready to audit your martech stack?"
+    subtitle: "Let's turn structural friction into scalable growth."
+    contact_lines:
+      - text: "MASSIVE ROCKET"
+        bold: true
+        font_size: 12
+      - text: "100+ Braze & Snowflake Experts  ·  200+ Implementations  ·  US, EMEA & APAC"
+        font_size: 10
+      - text: "massiverocket.com"
+        font_size: 11
+        color_role: "primary"

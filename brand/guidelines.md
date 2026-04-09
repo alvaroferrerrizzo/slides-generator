@@ -4,10 +4,11 @@
 
 - **Name**: Massive Rocket
 - **Tagline**: "Accelerating Customer Loyalty"
-- **Positioning**: Global Braze & Snowflake Agency
-- **Credentials**: 100+ AI, Braze & Snowflake experts · 200+ successful projects · +150 Braze certifications · Braze Orbit (highest tier, 2 years)
+- **Positioning**: Global Braze & Snowflake Agency — "a mix between an agency and a technology services firm"
+- **Credentials**: 100+ Snowflake & Braze experts · 9.1 customer satisfaction · 220+ Braze certifications · 200+ implementations · 3× Braze Orbit Partner
 - **Presence**: US, EMEA & APAC
-- **Industries**: QSR, retail, media, finance, travel, beauty
+- **Industries**: QSR, retail, media, finance, travel, beauty, fitness/wellness
+- **Core capabilities**: Martech Strategy, CDP & Composable Architecture, Enterprise Migration, Warehouse-Native Activation, AI Decisioning
 
 ## Tone of Voice
 
@@ -21,8 +22,19 @@
 | "€7M projected impact" | "Significant business impact" |
 | Short, punchy sentences | Long compound sentences |
 | Active voice: "We built..." | Passive: "It was implemented..." |
+| Frame problems as "structural friction" | Call it "technical debt" or vague "issues" |
+| "Hypotheses to validate" not "solutions" | Prescribe before diagnosing |
+| "Modernization within constraints" | "Full rebuild" or "rip and replace" |
+| Acknowledge client strengths before gaps | Lead with criticism |
 
 **Proof over promise**: Every capability claim should be backed by a specific client result when possible. Use references/index.yaml for proof points.
+
+**Strategic framing conventions** (from Equinox proposal pattern):
+- Name what's working before identifying friction ("Strong Foundation, Structural Friction")
+- Present recommendations as "strategic hypotheses" to validate, not prescriptions
+- Use the phrase "operational drag" to connect architecture issues to business impact
+- Quantify cost savings with ranges (e.g., "20–35% reduction") rather than single figures
+- Frame simplification as agility: "Best-of-Breed, not Most-of-Breed"
 
 ## Color Palette
 
@@ -97,11 +109,28 @@
 A well-structured Massive Rocket deck follows this pattern:
 
 1. **Title slide** — hook them
-2. **Section divider** — frame the problem
-3. **Value slides** (3-5 slides) — why this matters
-4. **Architecture diagram** — visualize the solution
-5. **Section divider** — transition to "how"
-6. **Methodology/framework** — overview of approach
-7. **Detail slides** (3-5 slides) — phase-by-phase with proof points and diagrams
-8. **Execution/capabilities** — what we deliver
-9. **Closing CTA** — call to action
+2. **Section divider** — frame the problem / agenda
+3. **Context slides** (2-3 slides) — acknowledge client's current state (strengths + friction)
+4. **Value slides** (3-5 slides) — why this matters, strategic hypotheses
+5. **Architecture diagram** — visualize the solution
+6. **Section divider** — transition to "how"
+7. **Methodology/framework** — overview of approach (phased evaluation framework)
+8. **Detail slides** (3-5 slides) — phase-by-phase with proof points and diagrams
+9. **Timeline slide** — evaluation roadmap with weekly milestones
+10. **Execution/capabilities** — what we deliver, case studies
+11. **Commercial summary** — options, pricing, scope (if applicable)
+12. **Next steps** — numbered action items
+13. **Closing CTA** — call to action
+
+### Proposal-specific conventions (from Equinox pattern)
+
+- **Agenda slide** early (slide 2-3) listing numbered sections
+- **"Understanding [Client] Today"** section before recommendations — show you've done homework
+- **Strengths vs Friction** two-column to frame current state diplomatically
+- **Strategic hypotheses** — present direction as hypotheses to validate, not foregone conclusions
+- **Evaluation framework** — always show a phased approach (typically 4 phases)
+- **Timeline/roadmap** — show weekly breakdown with activities mapped to phases
+- **Multiple commercial options** — offer 2-3 scoped options (rapid audit vs. deep evaluation)
+- **Next steps** — numbered 3-5 concrete actions to move forward
+- **Maturity scoring** — use 1-5 scale or traffic light (green/yellow/red) for capability assessment
+- **User stories by persona** — translate business needs into Marketing / Product / Analytics personas

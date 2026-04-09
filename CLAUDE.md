@@ -130,6 +130,7 @@ Edit the YAML and regenerate. The brief is the single source of truth for conten
 | `phase_with_data` | Numbered phase items | phase_num, data_letter, data_label, items[{title, description}], proof_point |
 | `card_grid` | 2xN numbered card grid | title, cards[{title, description}], proof_point |
 | `diagram_slide` | Embedded diagram image | title, subtitle, diagram_path, proof_point |
+| `timeline` | Weekly roadmap with activities | title, handwriting_subtitle, weeks[{label, activities[], highlight}], milestone |
 | `closing` | CTA closing slide | title, subtitle, contact_lines[] |
 
 ## Brand System

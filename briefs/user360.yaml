@@ -1,0 +1,297 @@
+meta:
+  title: "Customer 360 in Snowflake"
+  output_filename: "Customer_360_Snowflake.pptx"
+
+slides:
+  # ── Slide 1: Title ──────────────────────────────────────────────────────────
+  - type: title
+    title: "Customer 360 in Snowflake"
+    subtitle: "From Data Storage to Data Intelligence"
+    tagline: "Medallion Architecture  ·  Identity Resolution  ·  Predictive Intelligence"
+    bottom_bar: "MASSIVE ROCKET  ·  Global Braze & Snowflake Agency  ·  200+ Implementations"
+
+  # ── Slide 2: Section — The Problem ─────────────────────────────────────────
+  - type: section_divider
+    title: "The Challenge"
+    subtitle: "Scattered data, duplicate profiles, and zero predictive capability"
+
+  # ── Slide 3: The Problem ───────────────────────────────────────────────────
+  - type: three_column
+    title: "Why Customer 360 Matters"
+    handwriting_subtitle: "One customer shouldn't look like five."
+    columns:
+      - title: "Fragmented Data"
+        color_role: "text"
+        body: >-
+          Customer data lives across Shopify, Salesforce, GA4, loyalty
+          platforms, and more. Manual reconciliation is slow, error-prone,
+          and blocks real-time activation.
+      - title: "Unified Intelligence"
+        color_role: "primary"
+        body: >-
+          A Golden Record resolves identities across all systems — either
+          natively in Snowflake or via a third-party IDR provider — creating
+          a single source of truth.
+      - title: "Predictive Power"
+        color_role: "text"
+        body: >-
+          With unified profiles as the foundation, build predictive models
+          for CLV, churn, and next-best-action — enabling hyper-personalized
+          marketing at scale.
+    proof_point:
+      client: "e.l.f. Cosmetics"
+      text: >-
+        Customers interacted across e-commerce, loyalty, quizzes, and
+        subscriptions — each system creating its own ID. IDR unified them
+        into one profile.
+
+  # ── Slide 4: Medallion Architecture ────────────────────────────────────────
+  - type: content_with_metrics
+    title: "Medallion Architecture in Snowflake"
+    handwriting_subtitle: "Bronze. Silver. Gold. From raw ingestion to business intelligence."
+    body_lines:
+      - text: "A layered approach to data maturity"
+        bold: true
+        font_size: 15
+        space_after: 12
+      - text: >-
+          The Medallion Architecture progressively refines raw data into
+          actionable intelligence. Each layer adds quality, structure, and
+          business meaning — all within Snowflake.
+        font_size: 12
+        space_after: 14
+      - text: "From Data Storage to Data Intelligence"
+        bold: true
+        font_size: 13
+        color_role: "primary"
+        space_after: 14
+      - text: >-
+          This isn't just a data warehouse migration. It's the transition
+          from storing data to generating predictive intelligence that
+          drives revenue.
+        font_size: 12
+    metrics:
+      - label: "Bronze"
+        value: "Raw ingestion from up to 5 core sources"
+      - label: "Silver"
+        value: "Cleansed, unified datasets with resolved identities"
+      - label: "Gold"
+        value: "Business aggregates, CLV, churn scores, and NBA logic"
+
+  # ── Slide 5: Before vs. After ──────────────────────────────────────────────
+  - type: two_column_compare
+    title: "Storage vs. Intelligence"
+    handwriting_subtitle: "Stop hoarding data. Start using it."
+    left:
+      title: "Data Storage"
+      items:
+        - "Siloed systems with no cross-referencing"
+        - "Duplicate profiles across every platform"
+        - "Batch-only exports, 72-hour delays"
+        - "Segment-based campaigns, no personalization"
+    right:
+      title: "Data Intelligence"
+      items:
+        - text: "Unified Golden Record across all sources"
+        - text: "Identity resolution maps every key to one profile"
+        - text: "Real-time activation via Reverse ETL"
+        - text: "Predictive CLV, churn, and NBA per customer"
+          bold: true
+          color_role: "accent"
+    proof_point:
+      client: "Just Eat + RTL+"
+      text: >-
+        Both faced 72-hour batch delays. We designed architectures enabling
+        real-time triggers and gave CRM teams autonomous access to warehouse
+        data via Reverse ETL.
+
+  # ── Slide 6: Intelligence Models ───────────────────────────────────────────
+  - type: stat_cards
+    title: "Data Intelligence — Predictive Models"
+    handwriting_subtitle: "Know what your customers will do before they do it."
+    stats:
+      - headline: "Predicted CLV"
+        description: "Machine learning models forecast long-term customer value, enabling high-value journey triggers like VIP Rewards."
+      - headline: "Churn Probability"
+        description: "Proactive identification of at-risk customers based on engagement signals — deploy win-back offers before they leave."
+      - headline: "Next Best Action"
+        description: "Propensity models determine the optimal offer, content, or channel for each individual — replacing static rules with intelligence."
+    proof_point:
+      client: "Just Eat"
+      text: >-
+        Single customer propensity model for reactivation vouchers vs.
+        segment-based targeting — projected impact of €7M through smarter,
+        data-driven retention.
+
+  # ── Slide 7: Section — Our Approach ────────────────────────────────────────
+  - type: section_divider
+    title: "Delivery Approach"
+    subtitle: "A 10-week Medallion-led lifecycle from ingestion to activation"
+
+  # ── Slide 8: Framework ─────────────────────────────────────────────────────
+  - type: framework_columns
+    title: "10-Week Delivery Lifecycle"
+    handwriting_subtitle: "From raw data to predictive intelligence in 10 weeks"
+    steps:
+      - letter: "1"
+        title: "Discovery &\nBronze Setup"
+        phase_label: "Weeks 1–2"
+        phase_title: "Source Audit &\nRaw Ingestion"
+        description: "API credential gathering,\nraw ingestion into Bronze,\nIDR strategy selection"
+      - letter: "2"
+        title: "Silver Layer\n& IDR"
+        phase_label: "Weeks 3–5"
+        phase_title: "Cleansing &\nIdentity Mapping"
+        description: "Data standardization,\ndeterministic matching,\nunified_customer_id creation"
+      - letter: "3"
+        title: "Gold Layer &\nIntelligence"
+        phase_label: "Weeks 6–8"
+        phase_title: "Predictive Features\n& Modeling"
+        description: "Behavioral aggregation,\nCLV, churn, NBA scoring\nvia Snowpark"
+      - letter: "4"
+        title: "Activation &\nHandover"
+        phase_label: "Weeks 9–10"
+        phase_title: "Reverse ETL &\nTraining"
+        description: "Sync intelligence scores\nto CRM, stakeholder\ntraining and QA"
+
+  # ── Slide 9: Phase 1 — Discovery & Bronze ─────────────────────────────────
+  - type: phase_with_data
+    phase_num: 1
+    title: "Discovery & Bronze Setup"
+    handwriting_subtitle: "Audit, ingest, and choose your IDR strategy"
+    data_letter: "D"
+    data_label: "Weeks 1–2"
+    items:
+      - title: "Source System Audit"
+        description: >-
+          Map all data sources — Shopify, Salesforce, GA4, loyalty platforms —
+          and gather API credentials for integration into Snowflake.
+      - title: "Raw Ingestion (Bronze)"
+        description: >-
+          Ingest raw data from up to 5 core sources into the Bronze layer.
+          No transformation — preserving the original data for full traceability.
+      - title: "IDR Strategy Selection"
+        description: >-
+          Choose between native Snowflake deterministic matching (SQL/Python)
+          or ingesting resolved identities from a third-party CDP.
+    proof_point:
+      client: "Just Eat — Project Data Ignite"
+      text: >-
+        Identified 72-hour batch delays and missing Reverse ETL capability.
+        Designed optimized DWH vision and phased roadmap with costed deliverables.
+
+  # ── Slide 10: Phase 2 — Silver & IDR ──────────────────────────────────────
+  - type: phase_with_data
+    phase_num: 2
+    title: "Silver Layer & Identity Resolution"
+    handwriting_subtitle: "Cleanse, standardize, resolve"
+    data_letter: "A"
+    data_label: "Weeks 3–5"
+    items:
+      - title: "Data Cleansing & Standardization"
+        description: >-
+          Transform raw Bronze data into cleansed, filtered, and standardized
+          datasets in the Silver layer — ready for identity matching.
+      - title: "Identity Resolution"
+        description: >-
+          Execute deterministic matching logic mapping auth0_id, viking_id,
+          email, and anonymous_ids to a single unified_customer_id.
+      - title: "Golden Record Creation"
+        description: >-
+          Build a single, high-fidelity table containing resolved user
+          attributes and traits — the foundation for all downstream intelligence.
+    proof_point:
+      client: "e.l.f. Cosmetics"
+      text: >-
+        Resolved fragmented IDs across e-commerce, loyalty (CrowdTwist),
+        subscriptions (OrderGroove), and beauty profiles (Jebbit) into a
+        single Golden Record with Hightouch IDR.
+
+  # ── Slide 11: Phase 3 — Gold & Intelligence ───────────────────────────────
+  - type: phase_with_data
+    phase_num: 3
+    title: "Gold Layer & Intelligence Modeling"
+    handwriting_subtitle: "Where data becomes prediction"
+    data_letter: "T"
+    data_label: "Weeks 6–8"
+    items:
+      - title: "Behavioral Aggregation"
+        description: >-
+          Build business-level aggregates, dimensional tables, and
+          transactional views in the Gold layer from unified Silver data.
+      - title: "Predictive Feature Engineering"
+        description: >-
+          Create ML features for CLV prediction, churn probability, and
+          category/brand affinity scoring — all built in Snowpark.
+      - title: "Next-Best-Action Logic"
+        description: >-
+          Deploy propensity models that determine the optimal offer, content,
+          or channel for each unified profile — replacing rules with intelligence.
+    proof_point:
+      client: "Just Eat — Project Data Ignite"
+      text: >-
+        Moving from rule-based orchestration to AI-driven NBA. MVP
+        infrastructure, propensity models, and measurement structure —
+        designed to scale across 21 identified use cases.
+
+  # ── Slide 12: Phase 4 — Activation ────────────────────────────────────────
+  - type: phase_with_data
+    phase_num: 4
+    title: "Activation & Handover"
+    handwriting_subtitle: "Intelligence scores, live in your CRM"
+    data_letter: "A"
+    data_label: "Weeks 9–10"
+    items:
+      - title: "Reverse ETL Activation"
+        description: >-
+          Push intelligence scores (predicted_clv_tier, churn_risk, nba_action)
+          as custom attributes to Braze, SFMC, and media platforms.
+      - title: "Journey Activation"
+        description: >-
+          Trigger high-value journeys — VIP Rewards for high-CLV users,
+          Win-Back offers for high-churn users — all powered by Gold layer scores.
+      - title: "Stakeholder Training & QA"
+        description: >-
+          Train teams on activating intelligence scores, managing Reverse ETL
+          syncs, and interpreting model outputs. Full QA and handover.
+    proof_point:
+      client: "RTL+"
+      text: >-
+        Unlocked BigQuery → Braze warehouse data activation, enabling
+        CRM team to autonomously ingest new data types and build segments
+        without BI support.
+
+  # ── Slide 13: Deliverables ────────────────────────────────────────────────
+  - type: card_grid
+    title: "Standardized Deliverables"
+    handwriting_subtitle: "What you get at the end of 10 weeks."
+    columns: 2
+    cards:
+      - title: "Data Mapping\n& Design"
+        description: "Detailed mapping of source systems to Medallion layers and IDR logic. Delivered as Confluence documentation."
+      - title: "Snowflake IDR\nSchema"
+        description: "The join keys, logic, and schema resolving all identifiers into a unified view — deterministic matching in SQL."
+      - title: "Golden Record\nTable"
+        description: "A single, high-fidelity Snowflake table containing resolved user attributes and traits for every unified profile."
+      - title: "Data Intelligence\nLayer"
+        description: "SQL/ML models generating CLV, churn, and NBA scores for every unified profile — built in Snowpark."
+    proof_point:
+      client: "e.l.f. Cosmetics"
+      text: >-
+        Built multi-brand, multi-geo identity resolution with regional
+        IDR graphs and Golden Record survivorship rules (recency,
+        frequency, source priority).
+
+  # ── Slide 14: Closing ─────────────────────────────────────────────────────
+  - type: closing
+    title: "Ready to build your Customer 360?"
+    subtitle: "From fragmented data to predictive intelligence in 10 weeks."
+    contact_lines:
+      - text: "MASSIVE ROCKET"
+        bold: true
+        font_size: 12
+      - text: "100+ Braze & Snowflake Experts  ·  200+ Implementations  ·  US, EMEA & APAC"
+        font_size: 10
+      - text: "massiverocket.com"
+        font_size: 11
+        color_role: "primary"
